@@ -42,19 +42,30 @@ background.js     # Service worker — tracks on/off state, updates the toolbar 
 content.js        # Injected into every page — draws the control and drives playback speed
 ```
 
-## Installation
+## 📥 Installation
 
-This extension isn't published on a store yet — you load it directly from source.
+This extension isn't published on a browser store yet. You can download the latest version from the **[GitHub Releases](https://github.com/AlirezaNoorizadeh/Nx-Speed/releases/latest)** page and install it in a few clicks, or load it directly from source.
 
-#### Load Unpacked (Chrome, Edge, Brave, or any Chromium browser)
+### ✅ Install from a release (recommended)
+
+Works in Chrome, Edge, Brave, or any Chromium-based browser:
+
+1. Open the **[Releases](https://github.com/AlirezaNoorizadeh/Nx-Speed/releases/latest)** page and download the latest `Nx-Speed-vX.Y.Z.zip` file from the **Assets** section
+2. Extract the downloaded ZIP file
+3. Open `chrome://extensions` (or `edge://extensions` on Edge)
+4. Enable **Developer mode** (top-right toggle)
+5. Click **Load unpacked** and select the extracted folder
+6. Pin the icon from the extensions toolbar for quick access
+
+### 🧑‍💻 Load from source (development)
 
 ```bash
-git clone https://github.com/AlirezaNoorizadeh/nx-speed.git
+git clone https://github.com/AlirezaNoorizadeh/Nx-Speed.git
 ```
 
 1. Open `chrome://extensions` (or `edge://extensions` on Edge)
 2. Enable **Developer mode** (top-right toggle)
-3. Click **Load unpacked** and select the cloned `nx-speed` folder
+3. Click **Load unpacked** and select the cloned `Nx-Speed` folder
 4. Pin the icon from the extensions toolbar for quick access
 
 > **Note:** No special permissions setup needed — the extension only uses `storage` and runs on all pages so it can find media anywhere.
